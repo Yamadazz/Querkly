@@ -1,0 +1,15 @@
+node_modules/
+release/
+dist/
+out/
+*.log
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop-v2.png
+binds-shot.png
+test-result.txt
+gh-login*.txt
+cookies.txt

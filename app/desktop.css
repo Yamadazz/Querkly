@@ -1,0 +1,43 @@
+.desktop{max-width:520px}
+html,body{scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+.code-card{border-radius:25px;padding:22px;margin-bottom:13px;background:linear-gradient(130deg,#7356af99,#3c427a75 50%,#24788355);border-color:#d6c6ff32}
+.code-display{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;border-radius:18px;background:#09091166;border:1px solid #ffffff1c}
+.code-display span{font-size:38px;font-weight:700;letter-spacing:9px;font-variant-numeric:tabular-nums;background:linear-gradient(100deg,#e4d4ff,#9cefef);color:transparent;background-clip:text}
+.code-display button{height:38px;padding:0 14px;border-radius:12px;border:1px solid #ffffff2b;background:#ffffff12;color:#f0ebff;font-size:10.5px;font-weight:600}
+.hint-line{font-size:10.5px;color:#a19db5;line-height:1.5;margin:10px 0}
+.address-list,.device-list,.bind-list{display:grid;gap:8px}
+.address-row{display:flex;align-items:center;gap:10px;width:100%;padding:11px 13px;border-radius:14px;border:1px solid #ffffff18;background:#ffffff09;color:var(--ink);text-align:left}
+.address-row span{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.address-row b{font-size:11.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.address-row small{font-size:9px;color:#9793aa}
+.address-row i{font-style:normal;color:#c8b8ff;font-size:13px}
+.device-row{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:14px;border:1px solid #ffffff14;background:#ffffff08}
+.device-badge{width:34px;height:34px;flex:none;border-radius:11px;display:grid;place-items:center;font-size:14px;background:#ffffff0e;color:#8f8ba3}
+.device-badge.live{background:#8de9c717;color:#a6f0d5}
+.device-meta{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.device-meta b{font-size:11px;font-weight:600}
+.device-meta small{font-size:9px;color:#9793aa;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.revoke-button{border:1px solid #ff8b9e38;border-radius:10px;background:#ff657614;color:#ffb3be;font-size:9px;padding:7px 9px;font-weight:600}
+.ghost-button{width:100%;margin-top:9px;height:42px;border:1px solid #ffffff1f;border-radius:13px;background:#ffffff09;color:#dcd6ef;font-size:10.5px;font-weight:600}
+.ghost-button.accent{border-color:#b7a0ff40;background:#a98bff14;color:#d9cbff}
+.bind-card{padding:12px;border-radius:15px;border:1px solid #ffffff14;background:#ffffff08;display:grid;gap:8px}
+.bind-head{display:flex;align-items:center;gap:9px}
+.bind-head b{flex:1;font-size:11.5px}
+.bind-head .launcher-icon{width:31px;height:31px;font-size:15px}
+.bind-field{display:flex;flex-direction:column;gap:4px}
+.bind-field span{font-size:8.5px;letter-spacing:.6px;text-transform:uppercase;color:#9b97ad}
+.bind-field input{height:34px;border-radius:10px;border:1px solid #ffffff1b;background:#09091159;color:var(--ink);padding:0 10px;font:500 10.5px inherit;outline:0}
+.bind-field input:focus{border-color:#b69aff99}
+.bind-input-row{display:flex;gap:6px}
+.bind-input-row input{flex:1;min-width:0}
+.pick-button{flex:none;height:34px;padding:0 11px;border-radius:10px;border:1px solid #b7a0ff40;background:#a98bff14;color:#d9cbff;font-size:10px;font-weight:600}
+.toggle-row{display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;border:1px solid #ffffff14;background:#ffffff08;cursor:pointer}
+.toggle-row span{display:flex;flex-direction:column;gap:3px;flex:1}
+.toggle-row b{font-size:11px;font-weight:600}
+.toggle-row small{font-size:9px;color:#9793aa;line-height:1.4}
+.toggle-row input{position:absolute;opacity:0;pointer-events:none}
+.toggle-row i{width:40px;height:23px;flex:none;border-radius:14px;background:#3b394d;position:relative;transition:background .2s}
+.toggle-row i::after{content:"";position:absolute;width:17px;height:17px;left:3px;top:3px;border-radius:50%;background:#cfc9e4;transition:transform .2s,background .2s}
+.toggle-row input:checked+i{background:linear-gradient(120deg,#b79bff,#8fe8e7)}
+.toggle-row input:checked+i::after{transform:translateX(17px);background:#17141f}

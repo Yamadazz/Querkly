@@ -1,0 +1,36 @@
+{
+  "bindings": [
+    {
+      "id": "explorer",
+      "label": "Проводник",
+      "hint": "Файлы и папки",
+      "icon": "▤",
+      "exe": "explorer.exe",
+      "args": []
+    },
+    {
+      "id": "notepad",
+      "label": "Блокнот",
+      "hint": "Текстовый редактор",
+      "icon": "✎",
+      "exe": "notepad.exe",
+      "args": []
+    },
+    {
+      "id": "calc",
+      "label": "Калькулятор",
+      "hint": "Быстрый расчёт",
+      "icon": "▦",
+      "exe": "calc.exe",
+      "args": []
+    },
+    {
+      "id": "paint",
+      "label": "Paint",
+      "hint": "Рисование",
+      "icon": "◑",
+      "exe": "mspaint.exe",
+      "args": []
+    }
+  ]
+}

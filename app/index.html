@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <title>Querkly — пульт ПК</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="grain"></div>
+  <main class="app-shell">
+    <section class="auth-view" id="authView">
+      <div class="auth-card glass-panel">
+        <div class="brand-lockup"><div class="brand-mark">Q</div><span>QUERKLY <i>LOCAL</i></span></div>
+        <div class="auth-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="device-icon">⌘</div><span class="spark spark-a">✳</span><span class="spark spark-b">✦</span></div>
+        <p class="eyebrow">ВАША ЛОКАЛЬНАЯ ЭКОСИСТЕМА</p>
+        <h1>Всё под<br><span>контролем.</span></h1>
+        <p class="auth-copy">Подключитесь к компьютеру, чтобы управлять им с телефона.</p>
+        <form id="authForm">
+          <label for="pin">Код авторизации</label>
+          <div class="pin-field"><span class="lock-icon">◈</span><input id="pin" type="password" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" placeholder="Введите 5 цифр" autocomplete="one-time-code" required><button id="showPin" type="button" aria-label="Показать код">◉</button></div>
+          <button class="connect-button" type="submit"><span>Подключиться</span><b>↗</b></button>
+        </form>
+        <div class="auth-foot"><span class="secure-dot"></span><span>Защищённое локальное соединение</span></div>
+        <p class="auth-error" id="authError" role="alert"></p>
+      </div>
+      <p class="network-note"><span>✦</span> Компьютер и телефон должны быть в одной Wi-Fi сети</p>
+    </section>
+
+    <section class="control-view hidden" id="controlView">
+      <header class="topbar glass-panel">
+        <div class="brand-mark small">Q</div><div class="header-title"><span class="eyebrow">QUERKLY / LOCAL</span><h2>Пульт управления</h2></div>
+        <button id="disconnect" class="disconnect-button" type="button" aria-label="Отключиться">↗</button>
+      </header>
+      <div class="welcome-row"><div><p class="eyebrow">УСТРОЙСТВО ПОДКЛЮЧЕНО</p><h1 id="pcName">Мой компьютер</h1></div><div class="online-pill"><i></i><span>В сети</span></div></div>
+
+      <section class="hero-card glass-panel">
+        <div class="hero-glow"></div><div class="hero-top"><div><p class="eyebrow">СИСТЕМНЫЙ ЗВУК</p><h2>Громкость</h2></div><div class="sound-symbol">♫</div></div>
+        <div class="volume-display">
+          <button class="volume-step" data-command="volumeDown" aria-label="Тише">−</button>
+          <div class="volume-visual"><div class="volume-number"><span id="volumeValue">--</span><small>%</small></div><div class="volume-caption" id="volumeCaption">ГРОМКОСТЬ ПК</div></div>
+          <button class="volume-step" data-command="volumeUp" aria-label="Громче">+</button>
+        </div>
+        <div class="volume-buttons">
+          <button class="mute-button" data-command="mute"><span id="speakerIcon">◖</span> <em id="muteLabel">Выключить звук</em></button>
+          <button class="mute-button mic-button" data-command="micToggle"><span id="micIcon">◉</span> <em id="micLabel">Микрофон</em></button>
+        </div>
+      </section>
+
+      <section class="glass-panel section-card">
+        <div class="section-title"><div><p class="eyebrow">МЕДИА-КОНТРОЛЬ</p><h2>Сейчас играет</h2></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="track-placeholder"><div class="album-art">♫</div><div><b>Медиаплеер Windows</b><span>Управление активным источником</span></div><span class="track-dot"></span></div>
+        <div class="media-controls"><button data-command="previous" aria-label="Предыдущий трек">|◀</button><button class="play-button" data-command="playPause" aria-label="Пауза или воспроизведение">▶</button><button data-command="next" aria-label="Следующий трек">▶|</button></div>
+      </section>
+
+      <section class="glass-panel section-card">
+        <div class="section-title"><div><p class="eyebrow">БЫСТРЫЙ ЗАПУСК</p><h2>Приложения</h2></div><span class="tool-count" id="bindCount">00</span></div>
+        <div class="launcher-grid" id="launcherGrid"><p class="empty-note">Добавьте приложения в config.json</p></div>
+      </section>
+
+      <section class="glass-panel section-card">
+        <div class="section-title"><div><p class="eyebrow">БЫСТРЫЙ ДОСТУП</p><h2>Инструменты</h2></div><span class="tool-count">04</span></div>
+        <div class="tools-grid"><button class="tool-tile" data-command="showDesktop"><span class="tool-icon desktop-icon">▱</span><span><b>Свернуть окна</b><small>Показать рабочий стол</small></span><i>↗</i></button><button class="tool-tile" data-command="taskManager"><span class="tool-icon task-icon">▦</span><span><b>Диспетчер задач</b><small>Открыть системный монитор</small></span><i>↗</i></button><button class="tool-tile" data-command="sleep"><span class="tool-icon sleep-icon">☾</span><span><b>Спящий режим</b><small>Перевести ПК в сон</small></span><i>↗</i></button><button class="tool-tile" data-command="restart"><span class="tool-icon restart-icon">↻</span><span><b>Перезагрузить ПК</b><small>Безопасный перезапуск</small></span><i>↗</i></button></div>
+        <button class="danger-button" data-command="powerOff"><span>⏻</span> Выключить компьютер</button>
+      </section>
+      <footer class="control-footer"><span class="secure-dot"></span> Локальное соединение <span class="footer-separator">·</span><span id="statusText">Активно</span></footer>
+    </section>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

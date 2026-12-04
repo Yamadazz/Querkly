@@ -1,0 +1,54 @@
+{
+  "name": "querkly",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Querkly — локальный пульт управления ПК с телефона",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "web": "node web-server.js",
+    "pack": "electron-builder --win portable",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^39.8.10",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "local.querkly.remote",
+    "productName": "Querkly",
+    "asar": true,
+    "asarUnpack": [
+      "agent/**/*"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "app/**/*",
+      "agent/**/*",
+      "assets/**/*",
+      "config.json"
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "Querkly-Portable-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Querkly"
+    }
+  }
+}

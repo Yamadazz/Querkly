@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Querkly</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="grain"></div>
+  <main class="app-shell desktop">
+    <header class="topbar glass-panel">
+      <div class="brand-mark small">Q</div>
+      <div class="header-title"><span class="eyebrow">QUERKLY / DESKTOP</span><h2>Пульт ПК</h2></div>
+      <button class="disconnect-button" id="minimize" type="button" aria-label="Свернуть в трей">—</button>
+    </header>
+
+    <section class="glass-panel code-card">
+      <div class="section-title"><div><p class="eyebrow">КОД ДЛЯ ТЕЛЕФОНА</p><h2>Подключение</h2></div><span class="online-pill"><i></i><span id="serverState">Работает</span></span></div>
+      <div class="code-display"><span id="code">•••••</span><button id="rotate" type="button">Сменить</button></div>
+      <p class="hint-line">Введите код на телефоне после открытия адреса ниже.</p>
+      <div class="address-list" id="addresses"></div>
+    </section>
+
+    <section class="glass-panel section-card">
+      <div class="section-title"><div><p class="eyebrow">УСТРОЙСТВА</p><h2>Подключения</h2></div><span class="tool-count" id="deviceCount">0</span></div>
+      <div class="device-list" id="devices"></div>
+      <button class="ghost-button" id="revokeAll" type="button">Отключить все устройства</button>
+    </section>
+
+    <section class="glass-panel section-card">
+      <div class="section-title"><div><p class="eyebrow">БИНДЫ</p><h2>Приложения</h2></div><span class="tool-count" id="bindCount">0</span></div>
+      <div class="bind-list" id="bindList"></div>
+      <button class="ghost-button accent" id="addBind" type="button">+ Добавить приложение</button>
+    </section>
+
+    <section class="glass-panel section-card">
+      <div class="section-title"><div><p class="eyebrow">СИСТЕМА</p><h2>Запуск и работа</h2></div></div>
+      <label class="toggle-row"><span><b>Запускать вместе с ПК</b><small>Querkly будет работать в трее после входа в Windows</small></span><input type="checkbox" id="autoStart"><i></i></label>
+      <button class="ghost-button" id="quitApp" type="button">Выйти из Querkly</button>
+    </section>
+
+    <footer class="control-footer"><span class="secure-dot"></span> Только локальная сеть <span class="footer-separator">·</span><span id="version"></span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="desktop.js"></script>
+</body>
+</html>
